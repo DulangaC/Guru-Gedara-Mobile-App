@@ -6,9 +6,10 @@
 
 ## 🎯 Project Objective
 
-To create a mobile-based intelligent learning environment that adapts to the needs of children with learning disabilities by offering:
-- Personalized math and language learning support
-- Finger-count based number recognition
+To create a mobile-based intelligent learning environment that adapts to the needs of children with learning disabilities (Dyslexia and Dyscalculia) by offering:
+- Personalized Sinhala and language learning support
+- Object Identification and Categorization
+- Sounds Identification and Categorization
 - Sinhala handwritten letter recognition
 - Real-time emotional tracking via face detection
 - Adaptive content suggestions based on subject weakness
@@ -36,41 +37,27 @@ To create a mobile-based intelligent learning environment that adapts to the nee
 
 ## 🧠 Machine Learning Models
 
-### 1. 🎭 Face Emotion Detection
-- **Algorithm:** CNN  
-- **Dataset:** [FER-2013](https://www.kaggle.com/datasets/msambare/fer2013)  
-- **Purpose:** Detects children's emotions during learning to adjust lesson difficulty and engagement
-
----
-
-### 2. ✋ Finger Count Recognition
-- **Algorithm:** CNN  
-- **Dataset:** [Finger Images Dataset](https://www.kaggle.com/datasets/koryakinp/fingers)  
-- **Purpose:** Enables number recognition and basic math through finger counting visuals
-
----
-
-### 3. 📝 Sinhala Handwritten Letter Recognition
+### 1. 📝 Sinhala Handwritten Letter Recognition
 - **Algorithm:** CNN  
 - **Dataset:** [Sinhala Handwritten Letters](https://www.kaggle.com/datasets/sathiralamal/sinhala-letter-454)  
 - **Purpose:** Helps children write and recognize Sinhala letters using camera input or drawing pad
 
 ---
 
-### 4. 📉 Subject Weakness Prediction
+### 2. 📉 Subject Weakness Prediction
 - **Algorithm:** Logistic Regression  
 - **Dataset:** Collected dataset from student quiz/game results  
 - **Purpose:** Predicts subject areas where the child is struggling and provides customized content
 
 ---
 
-## 👨‍💻 My Contribution – *Amila Thushantha*
+## 👨‍💻 My Contribution – *Dulanga WanniAchchi*
 
 - 🔹 Developed and maintained the **Flask backend** for model integration
 - 🔹 Integrated ML models for:
-  - Finger Count
-  - Face Emotion
-  - Sinhala Handwriting
+  - Identifying Objects
+  - identifying Sounds
+  - Sinhala Letters Writing and Building Words
   - Subject Weakness Prediction
 - 🔹 Built and tested RESTful APIs for mobile-backend communication
 - 🔹 Trained CNN-based models in **Google Colab**
@@ -85,7 +72,6 @@ To create a mobile-based intelligent learning environment that adapts to the nee
 
 ## 📲 App Features
 
-- 🧮 Math Lessons with visual finger counting
 - 🔤 Sinhala Letter Writing Practice
 - 😊 Emotion-based feedback and lesson adjustments
 - 🎮 Mini educational games with score tracking
